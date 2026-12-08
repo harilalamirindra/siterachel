@@ -1,0 +1,1470 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta charset="UTF-8">
+		<title>plantes medicinales</title>
+		<meta name="description" content="...">
+
+		<meta name="viewport" content="width=device-width, maximum-scale=5, initial-scale=1">
+		<!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+
+		<!-- up to 10% speed up for external res -->
+		<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+		<link rel="dns-prefetch" href="https://fonts.gstatic.com/">
+		<link rel="preconnect" href="https://fonts.googleapis.com/">
+		<link rel="preconnect" href="https://fonts.gstatic.com/">
+		<!-- preloading icon font is helping to speed up a little bit -->
+		<link rel="preload" href="assets/fonts/flaticon/Flaticon.woff2" as="font" type="font/woff2" crossorigin>
+
+		<link rel="stylesheet" href="assets/css/core.min.css">
+		<link rel="stylesheet" href="assets/css/vendor_bundle.min.css">
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+		<!-- favicon -->
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="apple-touch-icon" href="demo.files/logo/icon_512x512.png">
+		 <style>
+        /* Style pour la vidéo en arrière-plan */
+        .video-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Couvre toute la zone */
+            z-index: -1; /* Place la vidéo derrière les autres éléments */
+        }
+
+        /* Style pour le contenu par-dessus la vidéo */
+        .content {
+            position: relative;
+            z-index: 1; /* Assure que le contenu est au-dessus de la vidéo */
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+
+	</head>
+
+	<body>
+	   		<div id="wrapper">
+			     <!-- Header -->
+      <header id="header" class="shadow-xs">
+
+        <!-- TOP BAR -->
+        <div id="top_bar" class="bg-light"> <!-- optional if body.header-sticky is present: add .js-ignore class to ignore autohide and stay visible all the time -->
+          <div class="container">
+
+            <div class="text-nowrap"><!-- change with .scrollable-horizontal to horizontally scroll, if -only- no dropdown is present -->
+              <div class="d-flex justify-content-between">
+
+                <div class="d-inline-block float-start">
+                  <ul class="list-inline m-0">
+
+                    <!-- LANGUAGE -->
+                    <li class="dropdown list-inline-item m-0">
+
+                      <a id="topDDLanguage" href="#" class="py-2 d-inline-block" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">
+                        <i class="flag flag-us"></i> 
+                        <span class="text-muted px-2">Languages</span>
+                      </a>
+
+                      <div aria-labelledby="topDDLanguage" class="dropdown-menu dropdown-menu-hover p-1 pb-0 scrollable-vertical">
+                        <a href="#" class="active dropdown-item text-muted text-truncate lh-1 rounded mb-1">
+                          <i class="flag flag-us"></i> 
+                          English
+                        </a>
+                        <a href="#" class="dropdown-item text-muted text-truncate lh-1 rounded mb-1">
+                          <i class="flag flag-de"></i> 
+                          Malagasy
+                        </a>
+                        <a href="#" class="dropdown-item text-muted text-truncate lh-1 rounded mb-1">
+                          <i class="flag flag-fr"></i> 
+                          Francaise
+                        </a>
+                      </div>
+
+                    </li>
+                    
+
+                  </ul>
+                </div>
+
+
+                <div class="d-inline-block float-end">
+
+                  <ul class="list-inline m-0">
+
+                    <li class="dropdown list-inline-item">
+
+                      <a href="tel:+261 35 685 62" class="p-2 d-inline-block fw-medium">
+                        <i class="float-start fi fi-phone"></i> +261 33 85 256 85
+                      </a>
+
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /TOP BAR -->
+
+        <!-- Navbar -->
+        <div class="container position-relative">
+
+
+          <nav class="navbar navbar-expand-lg navbar-light justify-content-lg-between justify-content-md-inherit">
+
+            <div class="align-items-start">
+
+              <!-- mobile menu button : show -->
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainNav" aria-controls="navbarMainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <svg width="25" viewBox="0 0 20 20">
+                  <path d="M 19.9876 1.998 L -0.0108 1.998 L -0.0108 -0.0019 L 19.9876 -0.0019 L 19.9876 1.998 Z"></path>
+                  <path d="M 19.9876 7.9979 L -0.0108 7.9979 L -0.0108 5.9979 L 19.9876 5.9979 L 19.9876 7.9979 Z"></path>
+                  <path d="M 19.9876 13.9977 L -0.0108 13.9977 L -0.0108 11.9978 L 19.9876 11.9978 L 19.9876 13.9977 Z"></path>
+                  <path d="M 19.9876 19.9976 L -0.0108 19.9976 L -0.0108 17.9976 L 19.9876 17.9976 L 19.9876 19.9976 Z"></path>
+                </svg>
+              </button>
+
+              <!-- 
+                Logo : height: 70px max
+              -->
+              <a class="navbar-brand m-0" href="shop-index-1.html">
+                <img src="sr/logo.png" width="110" height="38" alt="...">
+              </a>
+
+            </div>
+
+            <form action="#search-page"  
+                method="GET" 
+                data-autosuggest="on" 
+
+                data-mode="json" 
+                data-json-max-results="10" 
+                data-json-related-title="Bienvenu" 
+                data-json-related-item-icon="fi fi-star-empty" 
+                data-json-suggest-title="Suggestions for you" 
+                data-json-suggest-noresult="No results for" 
+                data-json-suggest-item-icon="fi fi-search" 
+                data-json-suggest-min-score="5" 
+                data-json-highlight-term='true' 
+                data-contentType='application/json; charset=utf-8' 
+                data-dataType='json' 
+
+                data-container="#sow-search-container" 
+                data-input-min-length="2" 
+                data-input-delay="250" 
+                data-related-keywords="" 
+                data-related-url="_ajax/search_suggest_related.json" 
+                data-suggest-url="_ajax/search_suggest_input.json" 
+                data-related-action="related_get" 
+                data-suggest-action="suggest_get" 
+                class="js-ajax-search sow-search sow-search-mobile-float d-flex-1-1-auto m-0 mx-lg-5">
+              <div class="sow-search-input w-100">
+
+                <!-- rounded: form-control-pill -->
+                <div class="input-group-over d-flex align-items-center w-100 h-100 rounded form-control-pill">
+
+                  <input placeholder="what are you looking today?" aria-label="what are you looking today?" name="s" type="text" class="form-control-sow-search form-control" value="" autocomplete="off">
+
+                  <span class="sow-search-buttons">
+
+                    <!-- search button -->
+                    <button aria-label="Global Search" type="submit" class="btn shadow-none m-0 px-3 py-2 bg-transparent text-muted">
+                      <i class="fi fi-search fs-5 m-0"></i>
+                    </button>
+
+                    <!-- close : mobile only (d-inline-block d-lg-none) -->
+                    <a href="javascript:;" class="btn-sow-search-toggler btn btn-light shadow-none m-0 p-2 d-inline-block d-lg-none">
+                      <i class="fi fi-close fs-5 m-0"></i>
+                    </a>
+
+                  </span>
+
+                </div>
+
+              </div>
+
+              <!-- search suggestion container -->
+              <div class="sow-search-container w-100 p-0 hide shadow-md" id="sow-search-container">
+                <div class="sow-search-container-wrapper">
+
+                  <!-- main search container -->
+                  <div class="sow-search-loader p-3 text-center hide">
+                    <i class="fi fi-circle-spin fi-spin text-muted fs-1"></i>
+                  </div>
+
+                  <!-- 
+                    AJAX CONTENT CONTAINER 
+                    SHOULD ALWAYS BE AS IT IS : NO COMMENTS OR EVEN SPACES!
+                  --><div class="sow-search-content rounded w-100 scrollable-vertical"></div>
+
+                </div>
+              </div>
+              <!-- /search suggestion container -->
+
+              
+              <div class="sow-search-backdrop backdrop-dark hide"><!-- alternate: overlay-dark opacity-3 --></div>
+
+            </form>
+            <!-- /SEARCH -->
+
+
+
+
+            <!-- OPTIONS -->
+            <ul class="list-inline list-unstyled mb-0 d-flex align-items-end">
+
+              <!-- mobile : search toggler -->
+              <li class="list-inline-item mx-1 dropdown d-inline-block d-lg-none">
+
+                <a href="#" aria-label="Search" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" class="btn-sow-search-toggler d-inline-block text-center text-dark">
+                  <i class="fi fi-search fs-5"></i>
+                  <span class="d-block small">search</span>
+                </a>
+
+              </li>
+
+              <!-- my account -->
+              <li class="list-inline-item mx-1 dropdown">
+
+                <a href="#" aria-label="My Account" id="dropdownAccountOptions" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" class="d-inline-block text-center text-dark">
+                  <i class="fi fi-users fs-4"></i>
+                  <span class="d-block small">account</span>
+                </a>
+
+
+                <!-- dropdown -->
+                <div aria-labelledby="dropdownAccountOptions" class="list-unstyled dropdown-menu dropdown-menu-clean dropdown-click-ignore end-0 py-2 rounded-xl" style="min-width:215px;">
+
+                  <div class="dropdown-header px-4 mb-1 text-wrap fw-medium">John Doe</div>
+                  <div class="dropdown-divider mb-3"></div>
+                  <a class="dropdown-item active" href="account-index.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M8 3.293l6 6V13.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5V9.293l6-6zm5-.793V6l-2-2V2.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5z"></path>
+                      <path fill-rule="evenodd" d="M7.293 1.5a1 1 0 0 1 1.414 0l6.647 6.646a.5.5 0 0 1-.708.708L8 2.207 1.354 8.854a.5.5 0 1 1-.708-.708L7.293 1.5z"></path>
+                    </svg>
+                    <span>My account</span>
+                  </a>
+                  <a class="dropdown-item" href="account-orders.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M4 1.5H3a2 2 0 0 0-2 2V14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3.5a2 2 0 0 0-2-2h-1v1h1a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3.5a1 1 0 0 1 1-1h1v-1z"></path>
+                      <path fill-rule="evenodd" d="M9.5 1h-3a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5zm-3-1A1.5 1.5 0 0 0 5 1.5v1A1.5 1.5 0 0 0 6.5 4h3A1.5 1.5 0 0 0 11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3zm4.354 7.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 9.793l2.646-2.647a.5.5 0 0 1 .708 0z"></path>
+                    </svg>
+                    <span>My orders</span>
+                  </a>
+                  <a class="dropdown-item" href="account-favourites.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M8 2.748l-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01L8 2.748zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143c.06.055.119.112.176.171a3.12 3.12 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15z"></path>
+                    </svg>
+                    <span>Favourites</span>
+                  </a>
+                  <a class="dropdown-item" href="account-reward.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"></path>
+                      <path fill-rule="evenodd" d="M11.315 10.014a.5.5 0 0 1 .548.736A4.498 4.498 0 0 1 7.965 13a4.498 4.498 0 0 1-3.898-2.25.5.5 0 0 1 .548-.736h.005l.017.005.067.015.252.055c.215.046.515.108.857.169.693.124 1.522.242 2.152.242.63 0 1.46-.118 2.152-.242a26.58 26.58 0 0 0 1.109-.224l.067-.015.017-.004.005-.002zM4.756 4.566c.763-1.424 4.02-.12.952 3.434-4.496-1.596-2.35-4.298-.952-3.434zm6.488 0c1.398-.864 3.544 1.838-.952 3.434-3.067-3.554.19-4.858.952-3.434z"></path>
+                    </svg>
+                    <span>Reward points</span>
+                  </a>
+                  <a class="dropdown-item" href="account-coupons.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M10.273 2.513l-.921-.944.715-.698.622.637.89-.011a2.89 2.89 0 0 1 2.924 2.924l-.01.89.636.622a2.89 2.89 0 0 1 0 4.134l-.637.622.011.89a2.89 2.89 0 0 1-2.924 2.924l-.89-.01-.622.636a2.89 2.89 0 0 1-4.134 0l-.622-.637-.89.011a2.89 2.89 0 0 1-2.924-2.924l.01-.89-.636-.622a2.89 2.89 0 0 1 0-4.134l.637-.622-.011-.89a2.89 2.89 0 0 1 2.924-2.924l.89.01.622-.636a2.89 2.89 0 0 1 4.134 0l-.715.698a1.89 1.89 0 0 0-2.704 0l-.92.944-1.32-.016a1.89 1.89 0 0 0-1.911 1.912l.016 1.318-.944.921a1.89 1.89 0 0 0 0 2.704l.944.92-.016 1.32a1.89 1.89 0 0 0 1.912 1.911l1.318-.016.921.944a1.89 1.89 0 0 0 2.704 0l.92-.944 1.32.016a1.89 1.89 0 0 0 1.911-1.912l-.016-1.318.944-.921a1.89 1.89 0 0 0 0-2.704l-.944-.92.016-1.32a1.89 1.89 0 0 0-1.912-1.911l-1.318.016z"></path>
+                      <path fill-rule="evenodd" d="M10.354 6.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7 8.793l2.646-2.647a.5.5 0 0 1 .708 0z"></path>
+                    </svg>
+                    <span>Coupons</span>
+                  </a>
+                  <a class="dropdown-item" href="account-reviews.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path d="M3 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2h1a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1H1a2 2 0 0 1 2-2z"></path>
+                      <path d="M5 0h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2v-1a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1H3a2 2 0 0 1 2-2zM1 6v-.5a.5.5 0 0 1 1 0V6h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1H1zm0 3v-.5a.5.5 0 0 1 1 0V9h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1H1zm0 3v-.5a.5.5 0 0 1 1 0v.5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1H1z"></path>
+                    </svg>
+                    <span>My reviews</span>
+                  </a>
+                  <a class="dropdown-item" href="account-refunds.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.417A6 6 0 1 1 8 2v1z"></path>
+                      <path d="M8 4.466V.534a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384L8.41 4.658A.25.25 0 0 1 8 4.466z"></path>
+                    </svg>
+                    <span>My refunds</span>
+                  </a>
+                  <a class="dropdown-item" href="account-addresses.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>My addresses</span>
+                  </a>
+                  <a class="dropdown-item" href="account-settings.html">
+                    <svg class="text-gray-600 float-start" width="18px" height="18px" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                      <path fill-rule="evenodd" d="M.102 2.223A3.004 3.004 0 0 0 3.78 5.897l6.341 6.252A3.003 3.003 0 0 0 13 16a3 3 0 1 0-.851-5.878L5.897 3.781A3.004 3.004 0 0 0 2.223.1l2.141 2.142L4 4l-1.757.364L.102 2.223zm13.37 9.019L13 11l-.471.242-.529.026-.287.445-.445.287-.026.529L11 13l.242.471.026.529.445.287.287.445.529.026L13 15l.471-.242.529-.026.287-.445.445-.287.026-.529L15 13l-.242-.471-.026-.529-.445-.287-.287-.445-.529-.026z"></path>
+                    </svg>
+                    <span>Account settings</span>
+                  </a>
+                  <div class="dropdown-divider mt-3"></div>
+                  <a href="#" title="Log Out" class="dropdown-item mt-1">
+                    <i class="fi fi-power float-start"></i>
+                    Log Out
+                  </a>
+                </div>
+
+              </li>
+
+
+              <!-- favourites button : visible : desktop only -->
+              <li class="list-inline-item mx-1 dropdown d-none d-sm-block">
+
+                <a href="account-favourites.html" aria-label="My Favourites" class="d-inline-block text-center text-dark">
+                  <span class="badge bg-light text-dark position-absolute end-0 mt-n1 p-1">2</span>
+                  <i class="fi fi-heart-empty fs-4"></i>
+                  <span class="d-block small">favourites</span>
+                </a>
+
+              </li>
+
+
+              <!-- cart -->
+              <li class="list-inline-item mx-1 dropdown">
+                
+                <a href="#" aria-label="My Cart" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" class="d-inline-block text-center text-dark">
+                  <span class="badge bg-warning text-dark position-absolute end-0 mt-n1 p-1">2</span>
+                  <i class="fi fi-cart-1 fs-4"></i>
+                  <span class="d-block small">my cart</span>
+                </a>
+
+                <!-- dropdown -->
+                <div aria-labelledby="dropdownAccount" id="dropdownAccount" class="dropdown-menu dropdown-menu-clean dropdown-menu-invert dropdown-click-ignore mt-2 p-0 rounded-xl" style="width:300px"> 
+                  <div class="dropdown-header p-3 fw-medium">Cart Products</div> 
+
+                  <!--
+                  <div class="py-5 text-center bg-light">
+                    Your cart is empty!
+                  </div>
+                  -->
+
+
+                  <!-- item list -->
+                  <div class="max-vh-50 scrollable-vertical">
+
+                    <!-- item -->
+                    <div class="p-3 border-top border-light">
+
+                      <!-- image -->
+                      <div class="ratio ratio-1x1 float-start mt-1 bg-cover" 
+                        style="width:40px; background-image:url(demo.files/images/unsplash/products/thumb_330/barrett-ward-fYYUgvHYgpU-unsplash-min.jpg)"> </div> 
+
+                      <a href="#" class="small d-block link-normal">
+                        <span class="d-block text-truncate">
+                          1 &times; Product title comes here
+                        </span>
+                      </a>
+
+                      <span class="d-block small mt-1">$196.00</span>
+                    </div>
+                    <!-- /item -->
+
+
+                    <!-- item -->
+                    <div class="p-3 border-top border-light">
+
+                      <div class="ratio ratio-1x1 float-start mt-1 bg-cover" 
+                        style="width:40px; background-image:url(demo.files/images/unsplash/products/thumb_330/hardik-sharma-CrPAvN29Nhs-unsplash-min.jpg)"> </div> 
+
+                      <a href="#" class="small d-block link-normal">
+                        <span class="d-block text-truncate">
+                          1 &times; Product title comes here
+                        </span>
+                      </a>
+
+                      <span class="d-block small mt-1">$56.99</span>
+                    </div>
+                    <!-- /item -->
+
+
+                  </div>
+                  <!-- /item list -->
+
+
+                  <!-- subtotal -->
+                  <div class="fs-6 text-align-start border-top border-light px-3 py-2">
+                    Subtotal: <span class="float-end">$196.00</span>
+                  </div>
+
+
+                  <!-- go to cart button -->
+                  <div class="border-top border-light p-3">
+                    
+                    <a href="shop-page-cart-1.html" class="btn btn-primary w-100">
+                      <span>Go to Cart</span>
+                      <i class="fi fi-arrow-end smaller"></i>
+                    </a>
+
+                  </div>
+
+
+                </div>
+
+
+              </li>
+
+            </ul>
+            <!-- /OPTIONS -->
+
+
+          </nav>
+
+        </div>
+        <!-- /Navbar -->
+
+
+
+
+         <div class="clearfix">
+          
+          <!-- line -->
+          <hr class="m-0 bg-gray-500 opacity-25">
+          
+          <div class="container">
+
+            <nav class="navbar h-auto navbar-expand-lg navbar-light justify-content-lg-between justify-content-md-inherit">
+
+
+              
+              <div class="collapse navbar-collapse navbar-animate-fadein" style ="  display: flex;justify-content: center; "  id="navbarMainNav">
+
+
+                <!-- navbar : mobile menu -->
+                <div class="navbar-xs d-none"><!-- .sticky-top -->
+
+                  <!-- mobile menu button : close -->
+                  <button class="navbar-toggler pt-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainNav" aria-controls="navbarMainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <svg width="20" viewBox="0 0 20 20">
+                      <path d="M 20.7895 0.977 L 19.3752 -0.4364 L 10.081 8.8522 L 0.7869 -0.4364 L -0.6274 0.977 L 8.6668 10.2656 L -0.6274 19.5542 L 0.7869 20.9676 L 10.081 11.679 L 19.3752 20.9676 L 20.7895 19.5542 L 11.4953 10.2656 L 20.7895 0.977 Z"></path>
+                    </svg>
+                  </button>
+
+                  <!-- 
+                    Mobile Menu Logo 
+                    Logo : height: 70px max
+                  -->
+                  <a class="navbar-brand" href="shop-index-1.html">
+                    <img src="assets/images/logo/logo_dark.svg" width="110" height="38" alt="...">
+                  </a>
+
+                </div>
+               
+                <ul class="navbar-nav navbar-sm">
+                  
+                  <li class="nav-item dropdown active">
+
+                    <a href="#" id="mainNavHome" class="nav-link dropdown-toggle" 
+                      data-bs-toggle="dropdown" 
+                      aria-haspopup="true" 
+                      aria-expanded="false" data-gfont="Courgette">
+                      Home
+                    </a>
+
+                    <div aria-labelledby="mainNavHome" class="dropdown-menu dropdown-menu-clean dropdown-menu-hover dropdown-mega-xl dropdown-fadeindown rounded-xl rounded-top-0 p-0 overflow-hidden">
+
+                      <div class="row">
+
+                        <!-- menu items -->
+                        <div class="col-12 col-lg-7">
+
+                          <!-- 
+                            optional line column separator 
+                            .col-border-lg 
+                          -->
+                          <div class="row col-border-lg">
+
+                            <!-- title -->
+                            <h3 class="col-12 py-3 mx-lg-4 mt-2 fs-6 fw-bold">Shop variations</h3>
+
+                            <!-- col 6 -->
+                            <div class="col-12 col-lg-6">
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a href="index.html" class="dropdown-link">Home 1</a></li>
+                                <li class="dropdown-item"><a href="index.html" class="dropdown-link">Home 2</a></li>
+                               
+                              </ul>
+                            </div>
+
+                            
+
+                            <!-- col 3 -->
+                            <ul class="col-12 list-unstyled pt-3">
+                              <li class="dropdown-divider"></li>
+                              <li class="dropdown-item pt-1 pb-2">
+                                <a href="index.html#ecommerce" class="dropdown-link text-muted d-flex align-items-center">
+                                  <span class="pe-2">Visual mode</span>
+                                  <svg width="18px" height="18px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">  
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"></path>
+                                  </svg>
+                                </a>
+                              </li>
+                            </ul>
+
+                          </div>
+
+                        </div>
+
+                        <!-- image -->
+                        <div class="col px-3 py-5 bg-cover position-relative overlay-dark overlay-opacity-4 text-white d-flex flex-column align-items-center justify-content-center" 
+                        style="background-image: url(sr/dd.jpg);">
+						
+                         
+                         
+
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                  </li>
+				 <!-- Categories -->
+                  <li class="nav-item dropdown dropdown-mega">
+
+                    <a href="#" id="mainNavCats" class="nav-link dropdown-toggle" 
+                      data-bs-toggle="dropdown" 
+                      aria-haspopup="true" 
+                      aria-expanded="false" data-gfont="Courgette">
+                      Categories
+                    </a>
+
+                    <div aria-labelledby="mainNavCats" class="dropdown-menu dropdown-menu-hover dropdown-menu-clean dropdown-fadeindown rounded-xl rounded-top-0">
+                      <ul class="list-unstyled m-0 p-0">
+                        <li class="dropdown-item bg-transparent">
+
+                          <div class="row">
+
+                            <!-- col 1 -->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3"> les Raokandro</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="plante.html">Plantes Medicinales</a></li>                              
+                               
+                              </ul>
+
+                            </div>
+
+                            <!-- col 2 -->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3">Le Raphia</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="raphia.html">Produits rahia</a></li>
+                                
+                                
+                              </ul>
+
+                            </div>
+
+                            <!-- col 3 -->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3">Les Epices</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="spices.html">Epices de Madagascar</a></li>
+                                
+                               
+                              </ul>
+
+                            </div>
+							<!-- col 4-->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3">Autres</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="produits.html">Autres Produits</a></li>
+                                
+                               
+                              </ul>
+
+                            </div>
+
+                           
+                         <ul class="list-unstyled m-0 p-0">
+                        <li class="dropdown-item bg-transparent">
+
+                          <div class="row g-4">
+
+                            <!-- col 1 -->
+                            <div class="col-12 col-md-4">
+
+                              <!-- item -->
+                              <div class="ratio ratio-4x3 bg-cover overlay-dark overlay-opacity-3 text-white rounded lazy" data-background-image="sr/ging.jpg">
+                                <div class="position-absolute fw-medium top-0 p-3 p-lg-4 text-center d-flex flex-column align-items-center justify-content-center">
+                                  <span class="d-block text-uppercase smaller"></span>
+                                  <span class="d-block mb-3">Gingembre</span>
+                                  <a class="btn btn-sm btn-light" href="#">Voir</a>
+                                </div>
+                              </div>
+
+                            </div>
+
+                            <!-- col 2 -->
+                            <div class="col-12 col-md-4">
+
+                              <!-- item -->
+                              <div class="ratio ratio-4x3 bg-cover overlay-dark overlay-opacity-3 text-white rounded lazy" data-background-image="sr/sesam.jpg">
+                                <div class="position-absolute fw-medium top-0 p-3 p-lg-4 text-center d-flex flex-column align-items-center justify-content-center">
+                                  <span class="d-block text-uppercase smaller"></span>
+                                  <span class="d-block mb-3">Grain de Sesame</span>
+                                  <a class="btn btn-sm btn-light" href="#">Voir</a>
+                                </div>
+                              </div>
+
+                            </div>
+
+                            <!-- col 3 -->
+                            <div class="col-12 col-md-4">
+
+                              <!-- item -->
+                              <div class="ratio ratio-4x3 bg-cover overlay-dark overlay-opacity-3 text-white rounded lazy" data-background-image="sr/foie.png">
+                                <div class="position-absolute fw-medium top-0 p-3 p-lg-4 text-center d-flex flex-column align-items-center justify-content-center">
+                                  <span class="d-block text-uppercase smaller"></span>
+                                  <span class="d-bloc mb-3">Foie Gras</span>
+                                  <a class="btn btn-sm btn-light" href="#">Voir</a>
+                                </div>
+                              </div>
+
+                            </div>
+
+                          </div>
+
+                        </li>
+                      </ul>
+                 
+
+                          </div>
+
+                        </li>
+                      </ul>
+                    </div>
+					
+                  </li>
+
+                  <!-- produits -->
+                   <li class="nav-item" data-gfont="Courgette">
+                    <a href="produits.html" class="nav-link">Produits</a>
+                  </li><!-- produits -->
+				  
+				  
+				   <!-- Album -->
+                   <li class="nav-item" data-gfont="Courgette">
+                    <a href="album.html" class="nav-link"> Nos Albums</a>
+                  </li><!-- album -->
+				  
+				  
+				  
+                  <li class="nav-item" data-gfont="Courgette">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                  </li>
+
+
+                 
+                  <!-- back to main -->
+                  <li class="nav-item" data-gfont="Courgette">
+                    <a href="index.html" class="nav-link">Back to main</a>
+                  </li>
+
+
+                  <!-- social icons : mobile only -->
+                  <li class="nav-item d-block d-sm-none text-center mb-4">
+
+                    <h3 class="h6 text-muted">Follow Us</h3>
+
+                    <a href="#" class="btn btn-sm btn-facebook transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-facebook"></i> 
+                    </a>
+
+                    <a href="#" class="btn btn-sm btn-twitter transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-twitter"></i> 
+                    </a>
+
+                    <a href="#" class="btn btn-sm btn-linkedin transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-linkedin"></i> 
+                    </a>
+
+                    <a href="#" class="btn btn-sm btn-youtube transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-youtube"></i> 
+                    </a>
+
+                  </li>
+
+
+                  <!-- Get Smarty : mobile only (d-block d-sm-none)-->
+                  <li class="nav-item d-block d-sm-none">
+                    <a target="_blank" href="#buy_now" class="btn w-100 btn-primary shadow-none text-white m-0">
+                      Get Smarty
+                    </a>
+                  </li>
+
+                </ul>
+                <!-- /navbar : navigation -->
+
+
+              </div>
+
+            </nav>
+
+          </div>
+        </div>
+
+      </header>
+   <!-- /Header -->
+   
+    <!-- INTRO -->
+			<div class="section min-vh-75 bg-light position-relative overflow-hidden overlay-dark overlay-opacity-5 bg-cover jarallax" style="background-image:url('sr/uu.jpg')">
+				
+				<div class="container position-relative z-index-2 py-7 d-middle" data-aos="fade-in" data-aos-delay="0" data-aos-offset="0"> 
+						
+					<div class="w-100 text-white py-7 p-0-xs" data-jarallax-element="150">
+
+						<h1 class="display-3 fw-bold mb-0" data-gfont="Courgette">Les Raokandro Malagasy</h1>
+						<p class="h1 fw-bold mb-0"></p>
+
+					</div>
+
+				</div>
+
+				<div class="absolute-full w-100 overflow-hidden opacity-5 z-index-1">
+
+					<img class="img-fluid" width="2000" height="2000" src="assets/images/masks/shape-line-lense.svg" alt="...">
+				</div>
+
+				<!-- svg bottom wave -->
+				<svg class="position-absolute bottom-0 w-100 mb--n30 m-0-md m-0-xs" viewBox="0 0 1440 320"><path fill="#ffffff" d="M0,288L80,277.3C160,267,320,245,480,245.3C640,245,800,267,960,240C1120,213,1280,139,1360,101.3L1440,64L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path></svg>
+
+			</div>	
+			<!-- /INTRO -->
+     
+   
+            <!-- block : about -->
+			<div id="section_about" class="section">
+			    
+				<div class="container">
+				
+					<div class="row">
+					
+
+						<div class="col-12 col-lg-6 mb-5 jarallax" data-jarallax-element="-30">
+
+							<div class="overflow-hidden position-relative rounded">
+							
+							<!-- 	<img class="img-fluid rounded" src="sr/photo4.jpg" alt="..."> -->
+							<video  width="600" height="450" poster="sr/sn.jpg" controls>
+							   <source src="video/baobab.mp4" type="video/mp4">
+							  
+							</video>
+
+								<!-- svg wave -->
+								<svg height="110%" style="margin-top:-20px;margin-left:-15px;margin-right:-15px;" class="rtl-scalex-n1 position-absolute top-0 bottom-0 end-0 z-index-1" viewBox="0 0 93 471">
+									<path fill="#FFFFFF" d="M92.8333333,0 C76.9444444,16.3333333 67.1666667,37 63.5,62 C58,99.5 73,144.5 63.5,202 C54,259.5 24,293 5,345.5 C-4.22382609,370.986888 6.1692873e-12,426.5 31.5,471 C31.5,471 52,471 93,471 L92.8333333,0 Z"></path>
+								</svg>
+
+							</div>
+
+						</div>
+
+						<div class="col-12 col-lg-6">
+
+							<h4 class="h3 fw-bold mb-4" data-gfont="Courgette">
+								Découvrir les Vertus <span class="text-danger fw-medium">des Plantes Médicinales</span>, 
+								
+							</h4>
+
+							<p class="lead mb-5">
+							   Les Trésors Végétaux de Madagascar : L’Essence de la Nature au Service de Votre Bien-être" Enracinées dans la terre fertile et préservée de Madagascar, nos plantes médicinales sont des cadeaux précieux de la nature, cultivées et récoltées avec soin pour offrir à votre corps et à votre esprit des bienfaits inégalés. Chaque plante, empreinte des richesses uniques de l'île rouge, possède des vertus ancestrales qui ont traversé les âges et les traditions.
+							</p>
+
+							<a href="contact.html" class="btn btn-danger btn-soft">
+							   Contactez-nous
+							</a>
+
+						</div>
+
+					</div>
+				</div>
+			</div>
+			<!-- /block : about -->	
+			
+			<!-- OFFER BLOCK -->
+	
+		<div class="container">
+
+		<h2 class="h3 mb-5 text-center-xs fw-bold"  data-gfont="Courgette" style ="text-align:center">
+			<span class="text-danger">Nos produits remèdes</span>  Naturels de Madagascar
+		</h2>
+
+          <!-- product list -->
+          <div class="row g-2 g-xl-4">
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                 
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				      <a href="sr/g.jpg" class="image-link">
+                         <img class="img-fluid bg-suprime opacity-9" src="sr/g.jpg" alt="..."> 
+					   </a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">Figue de Babare</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                  
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				      <a href="sr/hjk.jpg" class="image-link">
+                      <img class="img-fluid bg-suprime opacity-9" src="sr/hjk.jpg" alt="..."> 
+					  </a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">LMada oil Moringa</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                 
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				   <a href="sr/hhh.jpg" class="image-link">
+                    <img class="img-fluid bg-suprime opacity-9" src="sr/hhh.jpg" alt="..."> 
+					 </a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">Huile essentiel Ravintsara</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                 
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				    <a href="sr/j.jpg" class="image-link">
+                    <img class="img-fluid bg-suprime opacity-9" src="sr/j.jpg" alt="..."> 
+					</a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">Fenugrec oil de Madagascar</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                  
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				    <a href="sr/yy.jpg" class="image-link">
+                    <img class="img-fluid bg-suprime opacity-9" src="sr/yy.jpg" alt="..."> 
+					</a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">Lorem ipsum dolor sit amet</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                  
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				    <a href="sr/miel.jpg" class="image-link">
+                    <img class="img-fluid bg-suprime opacity-9" src="sr/miel.jpg" alt="..."> 
+					</a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">Miel de Madagascar</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" 
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				    <a href="sr/bao.jpg" class="image-link">
+                     <img class="img-fluid bg-suprime opacity-9" src="sr/bao.jpg" alt="..."> 
+					</a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">Huile de Katrafay</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+
+            <!-- item -->
+            <div class="col-6 col-lg-3">
+
+              <div class="bg-white shadow-md shadow-3d-hover transition-all-ease-250 transition-hover-top rounded show-hover-container p-2 h-100">
+
+                <!-- hover buttons : top -->
+                <div class="position-absolute top-0 end-0 text-align-end z-index-3 m-3 show-hover-item d-none d-sm-inline-block" style="width:60px">
+                  
+                 
+                  <a href="#" class="btn-toggle btn bg-white shadow-lg btn-sm rounded-circle mb-2" 
+                    data-bs-toggle="tooltip" 
+                    data-bs-original-title="add to favourite" 
+                    data-bs-placement="left" 
+
+                    data-toggle-ajax-url-on="demo.files/php/demo.ajax_request.php?product_id=1&amp;action=add_to_favourite"
+                    data-toast-success-message="Added to your favourite!"
+                    data-toast-success-position="bottom-center">
+                    <i class="fi fi-heart-slim"></i>
+                  </a>
+
+                  <a href="#" class="btn bg-white shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" >
+                    <i class="fi fi-graph"></i>
+                  </a>
+
+                  <a href="#" class="btn btn-danger shadow-lg btn-sm rounded-circle mb-2" title="" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-original-title="add to cart">
+                    <i class="fi fi-cart-1"></i>
+                  </a>
+                </div>
+                <!-- /hover buttons : top -->
+
+
+                <a href="shop-page-product-2.html" class="d-block text-gray-800">
+
+                  
+                  <figure class="text-center bg-gradient-radial-light rounded-top overflow-hidden">
+				    <a href="sr/fi.jpg" class="image-link">
+                    <img class="img-fluid bg-suprime opacity-9" src="sr/fi.jpg" alt="..."> 
+					</a>
+                  </figure>
+
+                  <span class="d-block fs-6 p-2">
+
+                    <!-- rating -->
+                    <span class="d-block smaller text-muted">
+                      <i class="rating-4 smaller text-warning"></i> (4.7)
+                    </span>
+
+                    <!-- title -->
+                    <span class="d-block fw-medium">figues de barbare</span>
+
+                    <!-- price -->
+                    <span class="d-block fw-medium">
+                      <del class="text-muted">$112.00</del> 
+                      <span class="text-dark">$99.00</span>
+                    </span>
+
+                  </span>
+
+                </a>
+
+              </div>
+
+            </div>
+            <!-- /item -->
+
+          
+
+				</div>
+			</div>
+			<!-- /OFFER BLOCK -->
+	        
+
+
+          <!-- Footer -->
+			<footer id="footer" class="bg-gray-800 text-white bg-cover overlay-dark overlay-opacity-7" style="background-image:url('sr/vani.jpg')">
+
+				<!-- footer cta -->
+				<div class="container tet-white py-5 d-lg-flex flex-row align-items-lg-center">
+
+					<div class="row g-4 align-items-center">
+						<h4 class="col-lg-6 h2 mb-0">
+							"Integrez notre communaute en profitant de nos services .
+						</h4>
+						<div class="col text-lg-end">
+							<a href="" target="_blank" rel="noopener" class="btn btn-warning rounded-pill d-inline-flex align-items-center px-4">
+								<span class="text-dark me-2">Start now</span>
+								<svg width="18px" height="18px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">  
+								  <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+
+				</div>
+				<!-- /footer cta -->
+
+				<!-- line divider -->
+				<hr class="bg-gray-500 my-0 container">
+				
+				<div class="container py-5">
+
+					<div class="row g-4">
+						
+						<div class="col-12 col-lg-4 mb-4">
+
+							<!-- logo -->
+							<img width="110" height="38" src="sr/logo.png" alt="...">
+
+							<div class="my-4"><!-- copyright -->
+								<p class="small mb-0">&copy; 2022 My Company Inc.</p>
+								<p class="small mb-0">All rights reserved.</p>
+							</div>
+
+							<!-- social icons -->
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="facebook page">
+								<i class="fi fi-social-facebook text-dark"></i> 
+							</a>
+
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="twitter page">
+								<i class="fi fi-social-twitter text-dark"></i> 
+							</a>
+
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="linkedin page">
+								<i class="fi fi-social-linkedin text-dark"></i> 
+							</a>
+
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="youtube page">
+								<i class="fi fi-social-youtube text-dark"></i> 
+							</a>
+
+						</div>
+
+						<div class="col-12 col-lg-4 mb-4">
+
+							<h3 class="small mb-4">GET IN TOUCH</h3>
+
+							
+
+	            <div class="small d-flex align-items-start my-3">
+	              <svg class="me-3 flex-none my-1" height="24px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+	                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+	                <circle cx="12" cy="10" r="3"></circle>
+	              </svg>
+	              <ul class="list-unstyled p-0 m-0 w-100">
+	                <li>PO Box 21132</li>
+	                <li>Here Weare St, Melbourne</li>
+	                <li>Vivas 2355 Australia</li>
+	              </ul>
+	            </div>
+
+	            <div class="small d-flex align-items-start my-3">
+	              <svg class="me-3 flex-none my-1" height="24px" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">  
+	                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"></path>
+	              </svg>
+	              <ul class="list-unstyled p-0 m-0 w-100">
+	                <li>Phone: <a href="tel:26134 56 025 28" class="text-white text-dashed">+26134 56 025 28</a></li>
+	                <li>Email: <a href="mail:mailrachel@yahoo.fr" class="text-white text-dashed">mailrachel@yahoo.fr</a></li>
+	              </ul>
+	            </div>
+
+						</div>
+
+
+						<div class="col-12 col-lg-4 mb-4">
+
+							<h3 class="small mb-4">LEARN MORE</h3>
+
+							<ul class="list-unstyled"> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="contact-1.html">Contact</a>
+								</li> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="about-us-1.html">About Us</a>
+								</li> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="page-terms-and-conditions.html">Terms & Conditions</a>
+								</li> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="page-cookie.html">GDPR & Cookies</a>
+								</li> 
+							</ul>
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</footer>
+			<!-- /Footer -->
+	
+</div><!-- /wrapper -->
+	    <script src="assets/js/core.min.js"></script>
+		
+	
+	</body>
+</html>
+	

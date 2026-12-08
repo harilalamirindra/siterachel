@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta charset="UTF-8">
+		<title>Album photo</title>
+		<meta name="description" content="...">
+
+		<meta name="viewport" content="width=device-width, maximum-scale=5, initial-scale=1">
+		<!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+
+		<!-- up to 10% speed up for external res -->
+		<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+		<link rel="dns-prefetch" href="https://fonts.gstatic.com/">
+		<link rel="preconnect" href="https://fonts.googleapis.com/">
+		<link rel="preconnect" href="https://fonts.gstatic.com/">
+		<!-- preloading icon font is helping to speed up a little bit -->
+		<link rel="preload" href="assets/fonts/flaticon/Flaticon.woff2" as="font" type="font/woff2" crossorigin>
+
+		<link rel="stylesheet" href="assets/css/core.min.css">
+		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="assets/css/vendor_bundle.min.css">
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+		<!-- favicon -->
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="apple-touch-icon" href="demo.files/logo/icon_512x512.png">
+
+	</head>
+
+	<body data-s2t-class="btn-danger rounded-circle" >
+<div id="wrapper">
+	<!-- Header -->
+      <header id="header" class="shadow-xs">
+
+        <!-- TOP BAR -->
+        <div id="top_bar" class="bg-light"> <!-- optional if body.header-sticky is present: add .js-ignore class to ignore autohide and stay visible all the time -->
+          <div class="container">
+
+            <div class="text-nowrap"><!-- change with .scrollable-horizontal to horizontally scroll, if -only- no dropdown is present -->
+              <div class="d-flex justify-content-between">
+
+                <div class="d-inline-block float-start">
+                  <ul class="list-inline m-0">
+
+                    <!-- LANGUAGE -->
+                    <li class="dropdown list-inline-item m-0">
+
+                      <a id="topDDLanguage" href="#" class="py-2 d-inline-block" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">
+                        <i class="flag flag-us"></i> 
+                        <span class="text-muted px-2">Languages</span>
+                      </a>
+
+                      <div aria-labelledby="topDDLanguage" class="dropdown-menu dropdown-menu-hover p-1 pb-0 scrollable-vertical">
+                        <a href="#" class="active dropdown-item text-muted text-truncate lh-1 rounded mb-1">
+                          <i class="flag flag-us"></i> 
+                          English
+                        </a>
+                        <a href="#" class="dropdown-item text-muted text-truncate lh-1 rounded mb-1">
+                          <i class="flag flag-de"></i> 
+                          Malagasy
+                        </a>
+                        <a href="#" class="dropdown-item text-muted text-truncate lh-1 rounded mb-1">
+                          <i class="flag flag-fr"></i> 
+                          Francaise
+                        </a>
+                      </div>
+
+                    </li>
+                    
+
+                  </ul>
+                </div>
+
+
+                <div class="d-inline-block float-end">
+
+                  <ul class="list-inline m-0">
+
+                    <li class="dropdown list-inline-item">
+
+                      <a href="tel:+261 35 685 62" class="p-2 d-inline-block fw-medium">
+                        <i class="float-start fi fi-phone"></i> +261 33 85 256 85
+                      </a>
+
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <!-- /TOP BAR -->
+
+        <!-- Navbar -->
+        <div class="container position-relative">
+
+
+          <nav class="navbar navbar-expand-lg navbar-light justify-content-lg-between justify-content-md-inherit">
+
+            <div class="align-items-start">
+
+              <!-- mobile menu button : show -->
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainNav" aria-controls="navbarMainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <svg width="25" viewBox="0 0 20 20">
+                  <path d="M 19.9876 1.998 L -0.0108 1.998 L -0.0108 -0.0019 L 19.9876 -0.0019 L 19.9876 1.998 Z"></path>
+                  <path d="M 19.9876 7.9979 L -0.0108 7.9979 L -0.0108 5.9979 L 19.9876 5.9979 L 19.9876 7.9979 Z"></path>
+                  <path d="M 19.9876 13.9977 L -0.0108 13.9977 L -0.0108 11.9978 L 19.9876 11.9978 L 19.9876 13.9977 Z"></path>
+                  <path d="M 19.9876 19.9976 L -0.0108 19.9976 L -0.0108 17.9976 L 19.9876 17.9976 L 19.9876 19.9976 Z"></path>
+                </svg>
+              </button>
+
+              <!-- 
+                Logo : height: 70px max
+              -->
+              <a class="navbar-brand m-0" href="shop-index-1.html">
+                <img src="sr/logo.png" width="110" height="38" alt="...">
+              </a>
+
+            </div>
+
+            <form action="#search-page"  
+                method="GET" 
+                data-autosuggest="on" 
+
+                data-mode="json" 
+                data-json-max-results="10" 
+                data-json-related-title="Bienvenu" 
+                data-json-related-item-icon="fi fi-star-empty" 
+                data-json-suggest-title="Suggestions for you" 
+                data-json-suggest-noresult="No results for" 
+                data-json-suggest-item-icon="fi fi-search" 
+                data-json-suggest-min-score="5" 
+                data-json-highlight-term='true' 
+                data-contentType='application/json; charset=utf-8' 
+                data-dataType='json' 
+
+                data-container="#sow-search-container" 
+                data-input-min-length="2" 
+                data-input-delay="250" 
+                data-related-keywords="" 
+                data-related-url="_ajax/search_suggest_related.json" 
+                data-suggest-url="_ajax/search_suggest_input.json" 
+                data-related-action="related_get" 
+                data-suggest-action="suggest_get" 
+                class="js-ajax-search sow-search sow-search-mobile-float d-flex-1-1-auto m-0 mx-lg-5">
+              <div class="sow-search-input w-100">
+
+                <!-- rounded: form-control-pill -->
+                <div class="input-group-over d-flex align-items-center w-100 h-100 rounded form-control-pill">
+
+                  <input placeholder="what are you looking today?" aria-label="what are you looking today?" name="s" type="text" class="form-control-sow-search form-control" value="" autocomplete="off">
+
+                  <span class="sow-search-buttons">
+
+                    <!-- search button -->
+                    <button aria-label="Global Search" type="submit" class="btn shadow-none m-0 px-3 py-2 bg-transparent text-muted">
+                      <i class="fi fi-search fs-5 m-0"></i>
+                    </button>
+
+                    <!-- close : mobile only (d-inline-block d-lg-none) -->
+                    <a href="javascript:;" class="btn-sow-search-toggler btn btn-light shadow-none m-0 p-2 d-inline-block d-lg-none">
+                      <i class="fi fi-close fs-5 m-0"></i>
+                    </a>
+
+                  </span>
+
+                </div>
+
+              </div>
+
+              <!-- search suggestion container -->
+              <div class="sow-search-container w-100 p-0 hide shadow-md" id="sow-search-container">
+                <div class="sow-search-container-wrapper">
+
+                  <!-- main search container -->
+                  <div class="sow-search-loader p-3 text-center hide">
+                    <i class="fi fi-circle-spin fi-spin text-muted fs-1"></i>
+                  </div>
+
+                  <!-- 
+                    AJAX CONTENT CONTAINER 
+                    SHOULD ALWAYS BE AS IT IS : NO COMMENTS OR EVEN SPACES!
+                  --><div class="sow-search-content rounded w-100 scrollable-vertical"></div>
+
+                </div>
+              </div>
+              <!-- /search suggestion container -->
+
+              
+              <div class="sow-search-backdrop backdrop-dark hide"><!-- alternate: overlay-dark opacity-3 --></div>
+
+            </form>
+            <!-- /SEARCH -->
+
+
+
+
+            <!-- OPTIONS -->
+            <ul class="list-inline list-unstyled mb-0 d-flex align-items-end">
+
+              <!-- mobile : search toggler -->
+              <li class="list-inline-item mx-1 dropdown d-inline-block d-lg-none">
+
+                <a href="#" aria-label="Search" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" class="btn-sow-search-toggler d-inline-block text-center text-dark">
+                  <i class="fi fi-search fs-5"></i>
+                  <span class="d-block small">search</span>
+                </a>
+
+              </li>
+
+              <!-- my account -->
+             
+
+
+             
+
+              
+
+            </ul>
+            <!-- /OPTIONS -->
+
+
+          </nav>
+
+        </div>
+        <!-- /Navbar -->
+
+
+
+
+         <div class="clearfix">
+          
+          <!-- line -->
+          <hr class="m-0 bg-gray-500 opacity-25">
+          
+         <div class="container">
+
+            <nav class="navbar h-auto navbar-expand-lg navbar-light justify-content-lg-between justify-content-md-inherit">
+
+
+              
+              <div class="collapse navbar-collapse navbar-animate-fadein" style ="  display: flex;justify-content: center; "  id="navbarMainNav">
+
+
+                <!-- navbar : mobile menu -->
+                <div class="navbar-xs d-none"><!-- .sticky-top -->
+
+                  <!-- mobile menu button : close -->
+                  <button class="navbar-toggler pt-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMainNav" aria-controls="navbarMainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <svg width="20" viewBox="0 0 20 20">
+                      <path d="M 20.7895 0.977 L 19.3752 -0.4364 L 10.081 8.8522 L 0.7869 -0.4364 L -0.6274 0.977 L 8.6668 10.2656 L -0.6274 19.5542 L 0.7869 20.9676 L 10.081 11.679 L 19.3752 20.9676 L 20.7895 19.5542 L 11.4953 10.2656 L 20.7895 0.977 Z"></path>
+                    </svg>
+                  </button>
+
+                  <!-- 
+                    Mobile Menu Logo 
+                    Logo : height: 70px max
+                  -->
+                  <a class="navbar-brand" href="shop-index-1.html">
+                    <img src="assets/images/logo/logo_dark.svg" width="110" height="38" alt="...">
+                  </a>
+
+                </div>
+               
+                <ul class="navbar-nav navbar-sm">
+                  
+                  <li class="nav-item dropdown active">
+
+                    <a href="#" id="mainNavHome" class="nav-link dropdown-toggle" 
+                      data-bs-toggle="dropdown" 
+                      aria-haspopup="true" 
+                      aria-expanded="false" data-gfont="Courgette">
+                      Home
+                    </a>
+
+                    <div aria-labelledby="mainNavHome" class="dropdown-menu dropdown-menu-clean dropdown-menu-hover dropdown-mega-xl dropdown-fadeindown rounded-xl rounded-top-0 p-0 overflow-hidden">
+
+                      <div class="row">
+
+                        <!-- menu items -->
+                        <div class="col-12 col-lg-7">
+
+                          <!-- 
+                            optional line column separator 
+                            .col-border-lg 
+                          -->
+                          <div class="row col-border-lg">
+
+                            <!-- title -->
+                            <h3 class="col-12 py-3 mx-lg-4 mt-2 fs-6 fw-bold">Shop variations</h3>
+
+                            <!-- col 6 -->
+                            <div class="col-12 col-lg-6">
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a href="index.html" class="dropdown-link">Home 1</a></li>
+                                <li class="dropdown-item"><a href="index.html" class="dropdown-link">Home 2</a></li>
+                               
+                              </ul>
+                            </div>
+
+                            
+
+                            <!-- col 3 -->
+                            <ul class="col-12 list-unstyled pt-3">
+                              <li class="dropdown-divider"></li>
+                              <li class="dropdown-item pt-1 pb-2">
+                                <a href="index.html#ecommerce" class="dropdown-link text-muted d-flex align-items-center">
+                                  <span class="pe-2">Visual mode</span>
+                                  <svg width="18px" height="18px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">  
+                                    <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"></path>
+                                  </svg>
+                                </a>
+                              </li>
+                            </ul>
+
+                          </div>
+
+                        </div>
+
+                        <!-- image -->
+                        <div class="col px-3 py-5 bg-cover position-relative overlay-dark overlay-opacity-4 text-white d-flex flex-column align-items-center justify-content-center" 
+                        style="background-image: url(sr/dd.jpg);">
+						
+                         
+                         
+
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                  </li>
+				 <!-- Categories -->
+                  <li class="nav-item dropdown dropdown-mega">
+
+                    <a href="#" id="mainNavCats" class="nav-link dropdown-toggle" 
+                      data-bs-toggle="dropdown" 
+                      aria-haspopup="true" 
+                      aria-expanded="false" data-gfont="Courgette">
+                      Categories
+                    </a>
+
+                    <div aria-labelledby="mainNavCats" class="dropdown-menu dropdown-menu-hover dropdown-menu-clean dropdown-fadeindown rounded-xl rounded-top-0">
+                      <ul class="list-unstyled m-0 p-0">
+                        <li class="dropdown-item bg-transparent">
+
+                          <div class="row">
+
+                            <!-- col 1 -->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3"> les Raokandro</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="plante.html">Plantes Medicinales</a></li>                              
+                               
+                              </ul>
+
+                            </div>
+
+                            <!-- col 2 -->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3">Le Raphia</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="raphia.html">Produits rahia</a></li>
+                                
+                                
+                              </ul>
+
+                            </div>
+
+                            <!-- col 3 -->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3">Les Epices</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="spices.html">Epices de Madagascar</a></li>
+                                
+                               
+                              </ul>
+
+                            </div>
+							<!-- col 4-->
+                            <div class="col-12 col-md-3">
+
+                              <h3 class="fs-6 fw-bold mb-3">Autres</h3>
+                              <ul class="list-unstyled">
+                                <li class="dropdown-item"><a class="dropdown-link" href="produits.html">Autres Produits</a></li>
+                                
+                               
+                              </ul>
+
+                            </div>
+
+                           
+                         <ul class="list-unstyled m-0 p-0">
+                        <li class="dropdown-item bg-transparent">
+
+                          <div class="row g-4">
+
+                            <!-- col 1 -->
+                            <div class="col-12 col-md-4">
+
+                              <!-- item -->
+                              <div class="ratio ratio-4x3 bg-cover overlay-dark overlay-opacity-3 text-white rounded lazy" data-background-image="sr/ging.jpg">
+                                <div class="position-absolute fw-medium top-0 p-3 p-lg-4 text-center d-flex flex-column align-items-center justify-content-center">
+                                  <span class="d-block text-uppercase smaller"></span>
+                                  <span class="d-block mb-3">Gingembre</span>
+                                  <a class="btn btn-sm btn-light" href="#">Voir</a>
+                                </div>
+                              </div>
+
+                            </div>
+
+                            <!-- col 2 -->
+                            <div class="col-12 col-md-4">
+
+                              <!-- item -->
+                              <div class="ratio ratio-4x3 bg-cover overlay-dark overlay-opacity-3 text-white rounded lazy" data-background-image="sr/sesam.jpg">
+                                <div class="position-absolute fw-medium top-0 p-3 p-lg-4 text-center d-flex flex-column align-items-center justify-content-center">
+                                  <span class="d-block text-uppercase smaller"></span>
+                                  <span class="d-block mb-3">Grain de Sesame</span>
+                                  <a class="btn btn-sm btn-light" href="#">Voir</a>
+                                </div>
+                              </div>
+
+                            </div>
+
+                            <!-- col 3 -->
+                            <div class="col-12 col-md-4">
+
+                              <!-- item -->
+                              <div class="ratio ratio-4x3 bg-cover overlay-dark overlay-opacity-3 text-white rounded lazy" data-background-image="sr/foie.png">
+                                <div class="position-absolute fw-medium top-0 p-3 p-lg-4 text-center d-flex flex-column align-items-center justify-content-center">
+                                  <span class="d-block text-uppercase smaller"></span>
+                                  <span class="d-bloc mb-3">Foie Gras</span>
+                                  <a class="btn btn-sm btn-light" href="#">Voir</a>
+                                </div>
+                              </div>
+
+                            </div>
+
+                          </div>
+
+                        </li>
+                      </ul>
+                 
+
+                          </div>
+
+                        </li>
+                      </ul>
+                    </div>
+					
+                  </li>
+
+                  <!-- produits -->
+                   <li class="nav-item" data-gfont="Courgette">
+                    <a href="produits.html" class="nav-link">Produits</a>
+                  </li><!-- produits -->
+				  
+				  
+				   <!-- Album -->
+                   <li class="nav-item" data-gfont="Courgette">
+                    <a href="album.html" class="nav-link"> Nos Albums</a>
+                  </li><!-- album -->
+				  
+				  
+				  
+                  <li class="nav-item" data-gfont="Courgette">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                  </li>
+
+
+                 
+                  <!-- back to main -->
+                  <li class="nav-item" data-gfont="Courgette">
+                    <a href="index.html" class="nav-link">Back to main</a>
+                  </li>
+
+
+                  <!-- social icons : mobile only -->
+                  <li class="nav-item d-block d-sm-none text-center mb-4">
+
+                    <h3 class="h6 text-muted">Follow Us</h3>
+
+                    <a href="#" class="btn btn-sm btn-facebook transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-facebook"></i> 
+                    </a>
+
+                    <a href="#" class="btn btn-sm btn-twitter transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-twitter"></i> 
+                    </a>
+
+                    <a href="#" class="btn btn-sm btn-linkedin transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-linkedin"></i> 
+                    </a>
+
+                    <a href="#" class="btn btn-sm btn-youtube transition-hover-top mb-2 rounded-circle text-white" rel="noopener">
+                      <i class="fi fi-social-youtube"></i> 
+                    </a>
+
+                  </li>
+
+
+                  <!-- Get Smarty : mobile only (d-block d-sm-none)-->
+                  <li class="nav-item d-block d-sm-none">
+                    <a target="_blank" href="#buy_now" class="btn w-100 btn-primary shadow-none text-white m-0">
+                      Get Smarty
+                    </a>
+                  </li>
+
+                </ul>
+                <!-- /navbar : navigation -->
+
+
+              </div>
+
+            </nav>
+
+          </div>
+        </div>
+
+      </header>
+      <!-- /Header -->
+	  
+	  
+	  <!-- INTRO -->
+			<div class="section bg-light overlay-dark overlay-opacity-7 bg-cover lazy" data-background-image="sr/aspe.jpg">
+				
+				<div class="container position-relative z-index-2"> 
+						
+					<div class="py-6 text-center text-white" data-aos="fade-in" data-aos-delay="0" data-aos-offset="0">
+
+						<!-- main title -->
+						<h1 class="display-5 fw-bold mb-0 fw-light">
+							<b class="text-danger" data-gfont="Courgette">Album Photo </b> <span class="typed" data-gfont="Courgette"
+												data-typed-string="epices| Raphia|Raokandro |etc..."
+												data-typed-speed-forward="80" 
+												data-typed-speed-back="40" 
+												data-typed-back-delay="700" 
+												data-typed-loop-times="infinite" 
+												data-typed-smart-backspace="true" 
+												data-typed-shuffle="false" 
+												data-typed-cursor="|"></span>
+						</h1>
+						
+						<!-- slogan -->
+						<p class="h5 fw-normal mb-0">
+							Building a Landing Page was never so Easy &amp; Interactive.
+						</p>
+						<div class="clearfix py-7">
+							<a href="#" class="btn btn-lg btn-primary transition-hover-top border-0 d-block-xs">
+								
+							</a>
+							
+							<span class="px-3 d-block-xs py-3"> OR </span>
+							
+							<a href="#" class="btn btn-lg btn-primary transition-hover-top border-0 d-block-xs">
+								
+							</a>
+						</div>
+
+						
+
+					</div>
+
+				</div>
+
+				<div class="absolute-full w-100 overflow-hidden opacity-5 z-index-1">
+					<img class="img-fluid" width="2000" height="2000" src="assets/images/masks/shape-line-lense.svg" alt="...">
+				</div>
+
+			</div>	
+			<!-- /INTRO -->
+			
+			
+			<!-- block : gallery -->
+			<div id="section_gallery" class="section bg-light">
+				<div class="container">
+					
+					<!-- title -->
+					<div class="max-w-600 mx-auto text-center mb-6" data-gfont="Courgette">
+						
+						<h1 class="fw-bold">
+							Enjoy beautiful Mémoires  <span class="text-danger">en Images</span>
+						</h1>
+					</div>
+
+					<div class="card-columns" data-aos="fade-up" data-aos-delay="450">
+
+						<a href="sr/up.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="w-100 img-fluid lazy rounded" data-src="sr/up.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/epo.jpeg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/epo.jpeg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/p2.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/p2.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/poo.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/poo.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/noix.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/noix.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/anis.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/anis.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/rp.jpeg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/rp.jpeg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/tailor.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/taylor.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/raphia2.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/raphia2.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+						<a href="sr/vanille.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/vanille.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+						
+						<a href="sr/fo1.jpg" data-photoswipe="gallery" class="card border-0 photoswipe transition-hover-top transition-all-ease-250 overflow-hidden overlay-dark-hover overlay-opacity-2">
+							<img class="img-fluid lazy rounded" data-src="sr/fo1.jpg" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxIDEiIC8+" alt="...">
+						</a>
+
+
+
+					</div>
+
+				</div>
+			</div>
+			<!-- /block : gallery -->
+
+	  
+	  
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+			<footer id="footer" class="bg-gray-800 text-white bg-cover overlay-dark overlay-opacity-7" style="background-image:url('sr/vani.jpg')">
+
+				<!-- footer cta -->
+				<div class="container tet-white py-5 d-lg-flex flex-row align-items-lg-center">
+
+					<div class="row g-4 align-items-center">
+						<h4 class="col-lg-6 h2 mb-0">
+							"Integrez notre communaute en profitant de nos services .
+						</h4>
+						<div class="col text-lg-end">
+							<a href="" target="_blank" rel="noopener" class="btn btn-warning rounded-pill d-inline-flex align-items-center px-4">
+								<span class="text-dark me-2">Start now</span>
+								<svg width="18px" height="18px" xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-arrow-right-short" viewBox="0 0 16 16">  
+								  <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"></path>
+								</svg>
+							</a>
+						</div>
+					</div>
+
+				</div>
+				<!-- /footer cta -->
+
+				<!-- line divider -->
+				<hr class="bg-gray-500 my-0 container">
+				
+				<div class="container py-5">
+
+					<div class="row g-4">
+						
+						<div class="col-12 col-lg-4 mb-4">
+
+							<!-- logo -->
+							<img width="110" height="38" src="sr/logo.png" alt="...">
+
+							<div class="my-4"><!-- copyright -->
+								<p class="small mb-0">&copy; 2022 My Company Inc.</p>
+								<p class="small mb-0">All rights reserved.</p>
+							</div>
+
+							<!-- social icons -->
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="facebook page">
+								<i class="fi fi-social-facebook text-dark"></i> 
+							</a>
+
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="twitter page">
+								<i class="fi fi-social-twitter text-dark"></i> 
+							</a>
+
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="linkedin page">
+								<i class="fi fi-social-linkedin text-dark"></i> 
+							</a>
+
+							<a href="#" class="btn btn-sm text-dark transition-hover-top mb-2 rounded-circle bg-white" rel="noopener" aria-label="youtube page">
+								<i class="fi fi-social-youtube text-dark"></i> 
+							</a>
+
+						</div>
+
+						<div class="col-12 col-lg-4 mb-4">
+
+							<h3 class="small mb-4">GET IN TOUCH</h3>
+
+							
+
+	            <div class="small d-flex align-items-start my-3">
+	              <svg class="me-3 flex-none my-1" height="24px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+	                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+	                <circle cx="12" cy="10" r="3"></circle>
+	              </svg>
+	              <ul class="list-unstyled p-0 m-0 w-100">
+	                <li>PO Box 21132</li>
+	                <li>Here Weare St, Melbourne</li>
+	                <li>Vivas 2355 Australia</li>
+	              </ul>
+	            </div>
+
+	            <div class="small d-flex align-items-start my-3">
+	              <svg class="me-3 flex-none my-1" height="24px" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">  
+	                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"></path>
+	              </svg>
+	              <ul class="list-unstyled p-0 m-0 w-100">
+	                <li>Phone: <a href="tel:26134 56 025 28" class="text-white text-dashed">+26134 56 025 28</a></li>
+	                <li>Email: <a href="mail:mailrachel@yahoo.fr" class="text-white text-dashed">mailrachel@yahoo.fr</a></li>
+	              </ul>
+	            </div>
+
+						</div>
+
+
+						<div class="col-12 col-lg-4 mb-4">
+
+							<h3 class="small mb-4">LEARN MORE</h3>
+
+							<ul class="list-unstyled"> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="contact-1.html">Contact</a>
+								</li> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="about-us-1.html">About Us</a>
+								</li> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="page-terms-and-conditions.html">Terms & Conditions</a>
+								</li> 
+								<li class="list-item mb-2">
+									<i class="fi fi-arrow-end me-2 smaller"></i>
+									<a class="text-gray-400" href="page-cookie.html">GDPR & Cookies</a>
+								</li> 
+							</ul>
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</footer>
+			<!-- /Footer -->
+	
+	
+			
+			
+			
+			
+</div><!-- /wrapper -->
+	    <script src="assets/js/core.min.js"></script>
+		
+	
+	</body>
+</html>
+	
